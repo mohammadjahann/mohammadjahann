@@ -116,6 +116,12 @@ I'm always interested in learning new technologies, solving development challeng
 
 ### 📫 Let's Connect
 
-I'm always open to learning, collaborating, discussing interesting projects, and connecting with other developers.
+<div align="center">
+
+  <p>
+    <a href="mailto:Mohammadjahann2@gmail.com"><img src="https://img.shields.io/badge/Email-Mohammadjahann2%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/mohammadjahann"><img src="https://img.shields.io/badge/GitHub-mohammadjahann-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  </p>
+</div>
 
 **Thanks for visiting my profile! 🚀**
