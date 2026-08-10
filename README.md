@@ -2,9 +2,11 @@
 
 Hi! I'm a **Frontend Developer** specializing in **React** and modern web development.
 
-I enjoy building **clean, responsive, and interactive user interfaces** with a strong focus on component-based architecture, usability, and maintainable code. I’m continuously improving my development skills by building real-world projects and exploring modern technologies and best practices.
+I enjoy building **clean, responsive, and interactive user interfaces** with a strong focus on component-based architecture, usability, and maintainable code.
 
-Alongside frontend development, I’m expanding my knowledge of **backend development with Node.js, Express, and MongoDB**, with the goal of becoming a well-rounded **Full-Stack Developer**.
+I'm continuously improving my development skills by building real-world projects and exploring modern technologies and best practices.
+
+Alongside frontend development, I'm expanding my knowledge of **backend development with Node.js, Express, and MongoDB**, with the goal of becoming a well-rounded **Full-Stack Developer**.
 
 ### What I Focus On
 
@@ -14,55 +16,66 @@ Alongside frontend development, I’m expanding my knowledge of **backend develo
 - 🎨 Designing modern user interfaces with **Tailwind CSS**
 - 📊 Working with APIs and displaying dynamic data
 - 🔐 Implementing authentication and authorization
-- 🗄️ Learning backend development with **Node.js, Express & MongoDB**
+- 🗄️ Building backend services with **Node.js, Express & MongoDB**
 - 🚀 Continuously learning and improving through real-world projects
 
 ---
 
-# 🛠️ Skills & Technologies
-
-### Frontend
-
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES6+)**
-- **TypeScript**
-- **React**
-- **React Router**
-- **Tailwind CSS**
-- **Context API**
-- **Redux Toolkit**
-- **Framer Motion**
-
-### Backend
-
-- **Node.js**
-- **Express.js**
-- **MongoDB**
-- **Mongoose**
-- **REST APIs**
-- **JWT Authentication**
-- **Nodemailer**
-
-### Tools & Services
-
-- **Git & GitHub**
-- **Vite**
-- **WebStorm**
-- **MongoDB Atlas**
-- **Supabase**
-- **Vercel**
-- **Netlify**
-
-### Data Visualization & APIs
-
-- **Recharts**
-- **REST APIs**
-- **CoinGecko API**
+### 🛠 Skills & Technologies
 
 ---
 
-# 🚀 Featured Projects
+#### 🎨 Frontend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+</p>
+
+#### ⚙️ Backend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge&logo=gmail&logoColor=white" />
+</p>
+
+#### 🔧 Tools & Services
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+</p>
+
+#### 📊 APIs & Data Visualization
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/CoinGecko_API-8DC647?style=for-the-badge&logo=coingecko&logoColor=white" />
+</p>
+
+---
+
+### 🚀 Featured Projects
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
@@ -72,13 +85,13 @@ Alongside frontend development, I’m expanding my knowledge of **backend develo
 
 ---
 
-# 📈 GitHub Activity
+### 📈 GitHub Activity
 
 I use GitHub to document my learning journey, build projects, experiment with new technologies, and continuously improve my development skills.
 
 ---
 
-# 🌱 Currently Learning
+### 🌱 Currently Learning
 
 I'm currently expanding my knowledge in:
 
@@ -93,7 +106,7 @@ My current goal is to combine my frontend experience with backend development an
 
 ---
 
-# 🎯 My Goal
+### 🎯 My Goal
 
 > **Build modern, scalable, and user-friendly web applications while continuously improving as a developer.**
 
@@ -101,7 +114,7 @@ I'm always interested in learning new technologies, solving development challeng
 
 ---
 
-# 📫 Let's Connect
+### 📫 Let's Connect
 
 I'm always open to learning, collaborating, discussing interesting projects, and connecting with other developers.
 
